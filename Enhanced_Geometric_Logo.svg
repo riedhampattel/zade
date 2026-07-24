@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="100%" height="100%" fill="white"/>
+  <g fill="#D4AA47">
+    <!-- Top large triangle -->
+    <polygon points="540,170 315,390 765,390"/>
+    <!-- Top right triangle -->
+    <polygon points="765,390 945,610 585,610"/>
+    <!-- Bottom left inverted triangle -->
+    <polygon points="130,610 490,610 310,830"/>
+    <!-- Bottom large inverted triangle -->
+    <polygon points="310,830 850,830 580,1100"/>
+  </g>
+</svg>
